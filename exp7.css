@@ -1,0 +1,53 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+}
+
+.container {
+    width: 910px;
+    height: 142px;
+    border: 1px solid black;
+    padding: 5px;
+}
+
+header {
+    background-color: lightgray;
+    text-align: center;
+    padding: 12px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+header span {
+    color: red;
+}
+
+nav {
+    margin-bottom: 7px;
+}
+
+nav a {
+    display: inline-block;
+    text-decoration: none;
+    color: #333;
+    padding: 6px 5px;
+    font-size: 12px;
+    margin-right: 3px;
+}
+
+.first-nav a {
+    background-color: lightblue;
+}
+
+.second-nav a {
+    background-color: lightgreen;
+}
+
+nav a:hover {
+    background-color: gray;
+    color: white;
+}
