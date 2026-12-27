@@ -1,0 +1,78 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+}
+
+.container {
+    width: 845px;
+    height: 368px;
+    border: 1px solid black;
+    margin: 10px 5px;
+}
+
+header {
+    background-color: #222;
+    color: white;
+    height: 37px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 13px;
+}
+
+.logo {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+}
+
+nav a,
+.user-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+}
+
+.user-links {
+    display: flex;
+    gap: 15px;
+}
+
+main h2 {
+    font-size: 16px;
+}
+
+main p {
+    font-size: 12px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+    .container {
+        width: 100%;
+        height: auto;
+    }
+
+    header {
+        height: auto;
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+}
